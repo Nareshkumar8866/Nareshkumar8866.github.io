@@ -18,6 +18,9 @@ window.PROJECTS = [
     desc: "Brand website for a cow-based, chemical-free agri brand, with bilingual content.",
     url: "https://www.gaunova.in/", image: "images/gau-nova.webp" },
 
+    { name: "Vidutikev", category: "Website", location: "",
+    desc: "", url: "https://vidutikev.com/", image: "images/vidutikev.webp" },
+
   { name: "Charvi Nail Studio", category: "Beauty", location: "Winnipeg, Canada",
     desc: "Nail studio site with services, price list, gallery and online booking.",
     url: "https://www.charvinail.ca/", image: "images/charvinail.webp" },
@@ -26,32 +29,45 @@ window.PROJECTS = [
     desc: "Real estate agency site with off-plan property search and enquiry forms.",
     url: "https://hohproperties.ae/", image: "images/hoh-properties.webp" },
 
-  { name: "Alakh Realty", category: "Real Estate", location: "",
-    desc: "", url: "", image: "images/alakh-realty.webp" },
-
   { name: "Sunrise CPA", category: "Accounting", location: "Winnipeg, Canada",
     desc: "Accounting firm site with client portal, resources and appointment booking.",
     url: "https://www.sunrisecpa.ca/", image: "images/sunrisecpa.webp" },
+
+   { name: "Prayas Association", category: "Non-profit", location: "Education",
+    desc: "Site for an organization supporting children with special needs, with events and gallery.",
+    url: "https://www.prayasassociation.org/", image: "images/prayas-association.webp" },
+
+    { name: "Klick Labs", category: "Website", location: "",
+    desc: "", url: "https://klicklabs.in", image: "images/klicklabs.webp" },
+
+  { name: "Hydrogen World", category: "Website", location: "",
+       desc: "", url: "https://hydrogenworld.info", image: "images/hydrogenworld.webp" },
+
+  { name: "Krishna Water Park", category: "Leisure", location: "",
+    desc: "", url: "https://krishnawaterpark.in/", image: "images/krishna-water-park.webp" },
+
+  { name: "Flamingo Family Resort", category: "Hospitality", location: "",
+   desc: "", url: "https://flamingofamilyresort.com/", image: "images/flamingo-family-resort.webp" },
+
+  { name: "Dr. Kathiriya", category: "Healthcare", location: "",
+    desc: "", url: "https://www.drkathiria.org", image: "images/dr-kathiriya.webp" },
+
+   
+  { name: "Alakh Realty", category: "Real Estate", location: "",
+    desc: "", url: "https://alakhrealty.in", image: "images/alakh-realty.webp" },
 
   { name: "Allergy & Asthma Care", category: "Healthcare", location: "Connecticut, USA",
     desc: "Clinic site with patient portal, online bill payment and physician pages.",
     url: "https://allergyandasthmacare.com/", image: "images/allergy-asthma-care.webp" },
 
-  { name: "Thrive GT", category: "Website", location: "",
-    desc: "", url: "", image: "images/thrive-gt.webp" },
-
   { name: "Made for Magazine", category: "Website", location: "",
-    desc: "", url: "", image: "images/madeformagazine.webp" },
-
-  { name: "Prayas Association", category: "Non-profit", location: "Education",
-    desc: "Site for an organization supporting children with special needs, with events and gallery.",
-    url: "https://www.prayasassociation.org/", image: "images/prayas-association.webp" },
+    desc: "", url: "https://madeformagazine.org", image: "images/madeformagazine.webp" },
 
   { name: "Fairfield Fierce", category: "Website", location: "",
-    desc: "", url: "", image: "images/fairfield-fierce.webp" },
+    desc: "", url: "https://www.fairfieldfierce.com", image: "images/fairfield-fierce.webp" },
 
   { name: "ENT Doctors CT", category: "Healthcare", location: "Connecticut, USA",
-    desc: "", url: "", image: "images/entdoctorsct.webp" },
+    desc: "", url: "https://www.entdoctorsct.com", image: "images/entdoctorsct.webp" },
 
   { name: "Stone King Jewelry", category: "Jewelry", location: "",
     desc: "", url: "", image: "images/stone-king-jewelry.webp" },
@@ -59,24 +75,10 @@ window.PROJECTS = [
   { name: "Leela Group", category: "Website", location: "",
     desc: "", url: "", image: "images/leelagroup.webp" },
 
-  { name: "Klick Labs", category: "Website", location: "",
-    desc: "", url: "", image: "images/klicklabs.webp" },
+   { name: "Kinex Industries", category: "Industrial", location: "",
+    desc: "", url: "https://www.kinexindustries.com/", image: "images/kinex-industries.webp" },
 
-  { name: "Kinex Industries", category: "Industrial", location: "",
-    desc: "", url: "", image: "images/kinex-industries.webp" },
+  { name: "Thrive GT", category: "Website", location: "",
+    desc: "", url: "", image: "images/thrive-gt.webp" },
 
-  { name: "Hydrogen World", category: "Website", location: "",
-    desc: "", url: "", image: "images/hydrogenworld.webp" },
-
-  { name: "Krishna Water Park", category: "Leisure", location: "",
-    desc: "", url: "", image: "images/krishna-water-park.webp" },
-
-  { name: "Flamingo Family Resort", category: "Hospitality", location: "",
-    desc: "", url: "", image: "images/flamingo-family-resort.webp" },
-
-  { name: "Vidutikev", category: "Website", location: "",
-    desc: "", url: "https://vidutikev.com/", image: "images/vidutikev.webp" },
-
-  { name: "Dr. Kathiriya", category: "Healthcare", location: "",
-    desc: "", url: "", image: "images/projects/dr-kathiriya.webp" }
 ];
